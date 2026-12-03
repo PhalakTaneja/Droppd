@@ -19,3 +19,4 @@
 2026-11-29  xushengfeng/eSearch
 2026-11-30  ianyh/Amethyst
 2026-12-01  jesseduffield/lazygit
+2026-12-03  restic/restic
