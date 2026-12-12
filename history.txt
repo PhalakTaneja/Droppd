@@ -28,3 +28,4 @@
 2026-12-09  Espanso
 2026-12-10  lwouis/alt-tab-macos
 2026-12-11  sharkdp/fd
+2026-12-12  usebruno/bruno
