@@ -31,3 +31,4 @@
 2026-12-12  usebruno/bruno
 2026-12-13  mtkennerly/ludusavi
 2026-12-14  JerryZLiu/Dayflow
+2026-12-16  Excalidraw
