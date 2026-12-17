@@ -33,3 +33,4 @@
 2026-12-14  JerryZLiu/Dayflow
 2026-12-16  Excalidraw
 2026-12-16  Excalidraw
+2026-12-17  plainhub/plain-app
