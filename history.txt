@@ -34,3 +34,4 @@
 2026-12-16  Excalidraw
 2026-12-16  Excalidraw
 2026-12-17  plainhub/plain-app
+2026-12-18  sabrogden/Ditto
