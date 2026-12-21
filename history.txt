@@ -37,3 +37,4 @@
 2026-12-18  sabrogden/Ditto
 2026-12-19  ksnip/ksnip
 2026-12-20  abue-ammar/tinycast
+2026-12-21  zellij-org/zellij
