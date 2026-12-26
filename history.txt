@@ -42,3 +42,4 @@
 2026-12-23  borgbackup/borg
 2026-12-24  ActivityWatch/activitywatch
 2026-12-25  eza
+2026-12-26  excalidraw/excalidraw
