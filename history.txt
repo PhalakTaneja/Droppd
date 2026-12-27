@@ -43,3 +43,4 @@
 2026-12-24  ActivityWatch/activitywatch
 2026-12-25  eza
 2026-12-26  excalidraw/excalidraw
+2026-12-27  usememos/memos
