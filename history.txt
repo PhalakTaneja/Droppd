@@ -44,3 +44,4 @@
 2026-12-25  eza
 2026-12-26  excalidraw/excalidraw
 2026-12-27  usememos/memos
+2026-12-28  PasteBar/PasteBarApp
