@@ -45,3 +45,4 @@
 2026-12-26  excalidraw/excalidraw
 2026-12-27  usememos/memos
 2026-12-28  PasteBar/PasteBarApp
+2026-12-29  mg-chao/snow-shot
