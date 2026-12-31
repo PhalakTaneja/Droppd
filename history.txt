@@ -46,3 +46,4 @@
 2026-12-27  usememos/memos
 2026-12-28  PasteBar/PasteBarApp
 2026-12-29  mg-chao/snow-shot
+2026-12-31  sharkdp/bat
