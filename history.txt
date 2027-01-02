@@ -48,3 +48,4 @@
 2026-12-29  mg-chao/snow-shot
 2026-12-31  sharkdp/bat
 2027-01-01  usememos/memos
+2027-01-02  PasteBar/PasteBarApp
